@@ -1,0 +1,11 @@
+12:44:21.990 - INFO - UTILS - version=1.5.1
+12:44:21.991 - INFO - UTILS - developer: Oliver Schwengers, github.com/oschwengers
+12:44:21.991 - INFO - UTILS - command: /opt/homebrew/Caskroom/miniforge/base/envs/bakta_env/bin/bakta --db /Users/tial/bakta_db/db-light --output bakta_anchor --prefix SCD6R1a SCD6R1a.fasta
+12:44:21.991 - INFO - UTILS - local time: 2026-10-07 12:44:21
+12:44:21.996 - INFO - UTILS - machine: type=arm, cores=10
+12:44:21.997 - INFO - UTILS - system: type=Darwin, release=24.5.0
+12:44:21.997 - INFO - UTILS - python: version=3.14.8, implementation=CPython
+12:44:21.997 - INFO - CONFIG - threads=10
+12:44:21.997 - INFO - CONFIG - verbose=False
+12:44:21.997 - INFO - CONFIG - debug=False
+12:44:21.997 - ERROR - CONFIG - unvalid database path: type=parameter, path=/Users/tial/bakta_db/db-light
